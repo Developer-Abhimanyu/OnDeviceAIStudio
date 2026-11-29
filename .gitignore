@@ -1,0 +1,36 @@
+
+# Android Studio
+*.iml
+.idea/
+.DS_Store
+
+# Gradle
+.gradle/
+**/build/
+.kotlin/
+
+# Local configuration
+local.properties
+
+# Android build outputs
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Logs and temporary files
+*.log
+*.hprof
+tmp/
+
+# Signing keys and credentials
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+secrets.properties
+.env
+.env.*
+
+# macOS
+.AppleDouble
+.LSOverride
